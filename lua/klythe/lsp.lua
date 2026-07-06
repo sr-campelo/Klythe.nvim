@@ -22,7 +22,7 @@ vim.lsp.config('lua_ls', {
 vim.lsp.enable('lua_ls')
 
 vim.lsp.config('stylua', {
-  cmd = { 'stylua' },
+  cmd = { 'stylua', '-' },
   filetypes = { 'lua' },
 })
 vim.lsp.enable('stylua')
@@ -45,3 +45,26 @@ vim.lsp.config('markdown_oxide', {
   capabilities = capabilities,
 })
 vim.lsp.enable('markdown_oxide')
+
+-- Html
+vim.lsp.config('html', {
+  cmd = { 'vscode-html-language-server', '--stdio' },
+  filetypes = { 'html' },
+})
+vim.lsp.enable('html')
+
+vim.lsp.config('prettierd', {
+  cmd = { 'prettierd', '${INPUT}' },
+  filetypes = {
+    'html',
+    'javascript',
+    'javascriptreact',
+    'typescript',
+    'typescriptreact',
+    'css',
+    'json',
+    'markdown',
+    'yaml',
+  },
+})
+vim.lsp.enable('prettierd')

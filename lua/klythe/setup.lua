@@ -28,4 +28,12 @@ require 'neo-tree'.setup {
   },
 }
 
+require 'fzf-lua'.setup {
+  winopts = {
+    preview = {
+      wrap = true,
+    },
+  },
+}
+
 require 'mason'.setup {}
