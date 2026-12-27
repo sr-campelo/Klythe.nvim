@@ -37,3 +37,5 @@ require 'fzf-lua'.setup {
 }
 
 require 'mason'.setup {}
+
+require 'klythe.wikilinks'.setup {}

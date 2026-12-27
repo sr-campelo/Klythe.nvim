@@ -6,6 +6,9 @@ vim.g.maplocalleader = ' '
 require 'klythe.keymaps'
 require 'klythe.mappings'
 
+-- Custom plugins
+require 'klythe.wikilinks'
+
 -- Pack
 require 'klythe.pack'
 require 'klythe.setup'
