@@ -282,7 +282,7 @@ function M.compile(options)
 
   local lines = vim.api.nvim_buf_get_lines(bufnr, 0, -1, false)
   local text = table.concat(lines, "\n")
-  if vim.api.nvim_get_option_value(text) then
+  if vim.bo[bufnr].eol then
     text = text .. "\n"
   end
   local prepared = M.prepare(text)
