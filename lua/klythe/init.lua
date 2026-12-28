@@ -8,6 +8,8 @@ require 'klythe.mappings'
 
 -- Custom plugins
 require 'klythe.wikilinks'
+require 'klythe.metadata'
+require 'klythe.fzf-metadata'
 
 -- Pack
 require 'klythe.pack'
