@@ -23,8 +23,9 @@ opt.cot = 'menu,menuone,noselect,nearest,fuzzy'
 opt.ph = 5
 opt.pmw = 400
 
--- Ignore pdfs
+-- Ignore pdfs and epubs
 vim.opt.wildignore:append('*.pdf')
+vim.opt.wildignore:append('*.epub')
 
 -- Background
 opt.bg = 'light' -- light background

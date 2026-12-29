@@ -625,7 +625,7 @@ function M.open_panel(path, type)
     vim.cmd("botright vsplit")
     panel.win = vim.api.nvim_get_current_win()
     vim.api.nvim_win_set_buf(panel.win, buf)
-    vim.api.nvim_win_set_width(panel.win, 42)
+    vim.api.nvim_win_resize(panel.win, 42, -1)
     vim.wo[panel.win].wrap = true
     vim.wo[panel.win].number = false
     vim.wo[panel.win].relativenumber = false
