@@ -1,4 +1,4 @@
-local opt = vim.opt
+local opt = vim.o
 -- Options
 opt.nu = true -- numbers
 opt.rnu = true -- relativenumber
@@ -22,6 +22,9 @@ opt.cpt = '.,o,w,b' --complete
 opt.cot = 'menu,menuone,noselect,nearest,fuzzy'
 opt.ph = 5
 opt.pmw = 400
+
+-- Ignore pdfs
+vim.opt.wildignore:append('*.pdf')
 
 -- Background
 opt.bg = 'light' -- light background
