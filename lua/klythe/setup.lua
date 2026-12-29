@@ -38,7 +38,7 @@ require 'neo-tree'.setup {
         end
 
         if path:match("%.pdf$") then
-          vim.fn.jobstart({ "xdg-open", path }, { detach = true })
+          vim.fn.jobstart({ "flatpak", "run", "org.kde.okular", path }, { detach = true })
           return
         end
 
